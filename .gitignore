@@ -1,0 +1,21 @@
+# secrets / tracker
+.env
+.env.*
+cli.mjs
+TRACKER_QUEUE.md
+
+# gathered references (clones)
+refs/
+
+# build output and local artifacts
+out/
+build/
+logs/
+backup/
+dtb/
+recovery/
+*.log
+*.img
+*.simg
+*.zip
+*.ipsw
