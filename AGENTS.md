@@ -40,9 +40,8 @@ CPU rendering only). GPU reference: https://hackios.appaiproxy.com/device/genera
 
 ## iOSOnAnd tracker
 
-The port's repo is not on GitHub yet; once it exists it is added to the tracker with
-`repo-add OWNER/REPO --new-device "Galaxy A04e" --model a04e --soc "MT6765"`, which
-creates the device page at https://hackios.appaiproxy.com/device/<slug>.
+This port is at https://hackios.appaiproxy.com/device/a04e (device slug `a04e`,
+repo `cuentalibredelafamily-del/ios-a04e`, base project `ios-sweet`).
 
 Follow the `iosonand-tracker` skill (`.claude/skills/iosonand-tracker/SKILL.md`;
 latest at https://hackios.appaiproxy.com/SKILL.md):
